@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Pizza Mechanic",
+    "slug": "pizza-mechanic",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0B0B0F"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pizzamechanic.app"
+    },
+    "android": {
+      "package": "com.pizzamechanic.app"
+    }
+  }
+}
